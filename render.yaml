@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: stripe-payment-automation
+    runtime: python
+    pythonVersion: 3.11
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn main:app --bind 0.0.0.0:$PORT"
+    envVars:
+      - key: STRIPE_API_KEY
+        scope: run
+      - key: STRIPE_WEBHOOK_SECRET
+        scope: run
+      - key: GOOGLE_SHEETS_ID
+        scope: run
+      - key: GOOGLE_SHEETS_NAME
+        scope: run
+      - key: SLACK_WEBHOOK_URL
+        scope: run
+      - key: SLACK_CHANNEL
+        scope: run
+      - key: PORT
+        value: "8000"

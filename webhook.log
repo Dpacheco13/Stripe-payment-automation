@@ -1,0 +1,17 @@
+2026-04-01 18:22:07,786 - __main__ - WARNING - STRIPE_API_KEY not set
+2026-04-01 18:22:07,786 - __main__ - WARNING - STRIPE_WEBHOOK_SECRET not set
+/home/ubuntu/stripe_payment_automation/main.py:44: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+INFO:     Started server process [2343]
+INFO:     Waiting for application startup.
+2026-04-01 18:22:07,858 - __main__ - ERROR - Failed to initialize Google Sheets handler: GOOGLE_SHEETS_ID environment variable not set
+2026-04-01 18:22:07,858 - slack_handler_v2 - WARNING - SLACK_WEBHOOK_URL not set - Slack notifications disabled
+2026-04-01 18:22:07,858 - __main__ - INFO - Slack handler initialized
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46516 - "GET /health HTTP/1.1" 200 OK
